@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gani Jewelry — Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">Gani <span>Jewelry</span></div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="catalog.html" class="nav-link">Catalog</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="burger" onclick="toggleMenu()">☰</div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="catalog.html">Catalog</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="./img/Gemini_Generated_Image_zgp68ezgp68ezgp6.png" alt="Jewelry" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-sub">Collection 2025</p>
+        <h1 class="hero-title">Jewelry,<br /><em>crafted for you</em></h1>
+        <p class="hero-desc">Every piece is a story. Every stone is a character.</p>
+        <a href="catalog.html" class="btn">View Catalog</a>
+      </div>
+    </section>
+
+    <section class="featured">
+      <div class="container">
+        <h2 class="section-title">Collection Highlights</h2>
+        <div class="cards-grid">
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="./img/c84078b6f29a826416d50d246c26e2d9.jpg" alt="Bracelet" />
+              <div class="card-overlay">
+                <a href="catalog.html" class="card-btn">View Details</a>
+              </div>
+            </div>
+            <div class="card-info">
+              <h3>Bracelet "Golden Wave"</h3>
+              <p>Gold • designer silhouette</p>
+              <span class="price">$180</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="./img/40975eec44a3aba2c5553107274b7e73.jpg" alt="Ring" />
+              <div class="card-overlay">
+                <a href="catalog.html" class="card-btn">View Details</a>
+              </div>
+            </div>
+            <div class="card-info">
+              <h3>Ring "Baroque"</h3>
+              <p>Sterling Silver 925 • natural pearl</p>
+              <span class="price">$90</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="./img/bfbff13c8b7bede6eb98fa11ee556450.jpg" alt="Necklace" />
+              <div class="card-overlay">
+                <a href="catalog.html" class="card-btn">View Details</a>
+              </div>
+            </div>
+            <div class="card-info">
+              <h3>Necklace "Silk"</h3>
+              <p>White gold • designer silhouette</p>
+              <span class="price">$120</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="banner">
+      <div class="banner-img">
+        <img src="./img/Без названия (10).jpg" alt="Banner" />
+        <div class="banner-overlay"></div>
+      </div>
+      <div class="banner-text">
+        <h2>Custom Order</h2>
+        <p>We'll create a piece from your own sketch</p>
+        <a href="contact.html" class="btn btn-light">Contact Us</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">Gani Jewelry</div>
+      <p class="footer-copy">© 2025 Gani Jewelry. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      var m = document.getElementById('mobileMenu');
+      m.classList.toggle('open');
+    }
+  </script>
+
+</body>
+</html>

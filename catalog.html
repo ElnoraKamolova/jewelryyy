@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gani Jewelry — Catalog</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">Gani <span>Jewelry</span></div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="catalog.html" class="nav-link active">Catalog</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="burger" onclick="toggleMenu()">☰</div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="catalog.html">Catalog</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <h1>Jewelry Catalog</h1>
+      <p>Find the piece that tells your story</p>
+    </section>
+
+    <section class="catalog-section">
+      <div class="container">
+
+        <div class="filters">
+          <button class="filter-btn active" onclick="filterCards(this, 'all')">All</button>
+          <button class="filter-btn" onclick="filterCards(this, 'ring')">Rings</button>
+          <button class="filter-btn" onclick="filterCards(this, 'earring')">Earrings</button>
+          <button class="filter-btn" onclick="filterCards(this, 'necklace')">Necklaces</button>
+          <button class="filter-btn" onclick="filterCards(this, 'bracelet')">Bracelets</button>
+        </div>
+
+        <div class="cards-grid" id="catalogGrid">
+
+          <article class="card" data-cat="ring">
+            <div class="card-img-wrap">
+              <img src="./img/40975eec44a3aba2c5553107274b7e73.jpg" alt="Ring" />
+              <span class="card-tag">Rings</span>
+              <div class="card-overlay"><a href="#" class="card-btn">Add to Cart</a></div>
+            </div>
+            <div class="card-info">
+              <h3>Ring "Baroque"</h3>
+              <p>Sterling Silver 925 • natural pearl</p>
+              <span class="price">$180</span>
+            </div>
+          </article>
+
+          <article class="card" data-cat="earring">
+            <div class="card-img-wrap">
+              <img src="./img/dfc816989476a8ba918fd44adac71e89.jpg" alt="Earrings" />
+              <span class="card-tag">Earrings</span>
+              <div class="card-overlay"><a href="#" class="card-btn">Add to Cart</a></div>
+            </div>
+            <div class="card-info">
+              <h3>"Aurelia"</h3>
+              <p>Gold • elegant flower shape</p>
+              <span class="price">$95</span>
+            </div>
+          </article>
+
+          <article class="card" data-cat="necklace">
+            <div class="card-img-wrap">
+              <img src="./img/bfbff13c8b7bede6eb98fa11ee556450.jpg" alt="Necklace" />
+              <span class="card-tag">Necklaces</span>
+              <div class="card-overlay"><a href="#" class="card-btn">Add to Cart</a></div>
+            </div>
+            <div class="card-info">
+              <h3>Necklace "Silk"</h3>
+              <p>White gold • designer silhouette</p>
+              <span class="price">$120</span>
+            </div>
+          </article>
+
+          <article class="card" data-cat="bracelet">
+            <div class="card-img-wrap">
+              <img src="./img/c84078b6f29a826416d50d246c26e2d9.jpg" alt="Bracelet" />
+              <span class="card-tag">Bracelets</span>
+              <div class="card-overlay"><a href="#" class="card-btn">Add to Cart</a></div>
+            </div>
+            <div class="card-info">
+              <h3>Bracelet "Golden Wave"</h3>
+              <p>Gold • designer silhouette</p>
+              <span class="price">$180</span>
+            </div>
+          </article>
+
+          <article class="card" data-cat="ring">
+            <div class="card-img-wrap">
+              <img src="./img/6a53eac267167bc83ef28576e00ca7b3.jpg" alt="Ring 2" />
+              <span class="card-tag">Rings</span>
+              <div class="card-overlay"><a href="#" class="card-btn">Add to Cart</a></div>
+            </div>
+            <div class="card-info">
+              <h3>Ring "Auris"</h3>
+              <p>Gold • smooth rounded silhouette</p>
+              <span class="price">$220</span>
+            </div>
+          </article>
+
+          <article class="card" data-cat="earring">
+            <div class="card-img-wrap">
+              <img src="./img/3feaae0b9a9949458aa304daa597cd82.jpg" alt="Earrings 2" />
+              <span class="card-tag">Earrings</span>
+              <div class="card-overlay"><a href="#" class="card-btn">Add to Cart</a></div>
+            </div>
+            <div class="card-info">
+              <h3>Earrings "Lumira"</h3>
+              <p>Gold-plated • classic pearl</p>
+              <span class="price">$170</span>
+            </div>
+          </article>
+
+          <article class="card" data-cat="necklace">
+            <div class="card-img-wrap">
+              <img src="./img/c3c0e4eea9a0438e9bc3605e20af6aea.jpg" alt="Necklace 2" />
+              <span class="card-tag">Necklaces</span>
+              <div class="card-overlay"><a href="#" class="card-btn">Add to Cart</a></div>
+            </div>
+            <div class="card-info">
+              <h3>Necklace "Evening"</h3>
+              <p>Yellow gold • natural pearl • clear crystals</p>
+              <span class="price">$85</span>
+            </div>
+          </article>
+
+          <article class="card" data-cat="bracelet">
+            <div class="card-img-wrap">
+              <img src="./img/ebb788a5e9681b15e0eab25b6d3a8558.jpg" alt="Bracelet 2" />
+              <span class="card-tag">Bracelets</span>
+              <div class="card-overlay"><a href="#" class="card-btn">Add to Cart</a></div>
+            </div>
+            <div class="card-info">
+              <h3>Bracelet "Venus"</h3>
+              <p>Rose gold, pearl</p>
+              <span class="price">$120</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">Gani Jewelry</div>
+      <p class="footer-copy">© 2025 Gani Jewelry. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+    function filterCards(btn, cat) {
+      document.querySelectorAll('.filter-btn').forEach(function(b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card').forEach(function(card) {
+        if (cat === 'all' || card.dataset.cat === cat) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
